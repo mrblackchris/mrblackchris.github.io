@@ -13,12 +13,12 @@
   <header>
     <p class="meta">MultiSensorTool · Android</p>
     <h1>Privacy Policy<br><span lang="de">Datenschutzerklärung</span></h1>
-    <p class="meta">Last updated / Zuletzt aktualisiert: <time datetime="2026-10-20">20 October 2026 / 20. Oktober 2026</time></p>
+    <p class="meta">Last updated / Zuletzt aktualisiert: <time datetime="2026-11-15">15 November 2026 / 15. November 2026</time></p>
     <nav aria-label="Languages / Sprachen"><a href="#en" lang="en" hreflang="en">English</a><a href="#de" lang="de" hreflang="de">Deutsch</a></nav>
   </header>
   <article id="en" lang="en" aria-labelledby="en-title">
     <h2 id="en-title">Privacy Policy</h2>
-<p>This policy explains how MultiSensorTool handles information when you use the Android app, and how this privacy-policy page is hosted. It describes the app functionality reviewed for version 1.8.</p>
+<p>This policy explains how MultiSensorTool handles information when you use the Android app, and how this privacy-policy page is hosted. It describes the app functionality reviewed for version 1.9.</p>
     <p class="summary">Measurements are processed on your device. We do not operate a service that receives your measurements. There are no user accounts, advertisements, or integrated analytics or advertising SDKs. Exporting files and Android system backups are separate, as explained below.</p>
 
     <h3>1. Controller and contact</h3>
@@ -34,9 +34,10 @@
       <li><strong>Location:</strong> when you use GPS or select GPS recording, the app processes the location supplied by Android, including latitude, longitude, accuracy and, if available, altitude, speed and bearing. Location permission can also allow Android to disclose Wi-Fi network identifiers or enable Bluetooth discovery on older Android versions. The app does not request background-location permission.</li>
       <li><strong>Wi-Fi:</strong> connection state, signal strength (RSSI in dBm), network name (SSID), access-point address (BSSID), phone MAC address if Android permits access, frequency, link speed, local IP addresses, subnet/prefix, gateways, DNS, DHCP server, network interface, MTU and Private DNS information where available. Selected Wi-Fi recordings contain signal measurements and network identifiers/names available to the app.</li>
       <li><strong>Bluetooth:</strong> connection information, device names and addresses, discovery/advertisement information and signal strength. Discovery may temporarily receive and hold information about nearby devices, including unconnected devices, in app memory. The interface and recordings use connected devices only. A Bluetooth recording can contain the connected device's name, address, RSSI and measurement time. The app does not automatically pair with devices or create remote device connections.</li>
+      <li><strong>Microphone:</strong> with your permission, audio samples are analyzed in memory while the app is in the foreground to display digital peak levels and a frequency spectrum. If you select microphone recording, only peak levels (dBFS), corresponding strongest frequencies (Hz) and timestamps are saved in the common CSV. No raw audio files, speech transcripts or saved spectra are created, and audio is not uploaded to the developer. Stop microphone access by leaving the tool when not recording, deselecting it in Record, leaving the app or revoking permission. Exported measurement CSV files and system backups follow the rules below.</li>
       <li><strong>Recordings and settings:</strong> selected measurement values, units, timestamps and accuracy indicators are stored when you start recording. The app also saves local preferences such as selected sensors, recording options, caliper units and screen calibration. The caliper uses screen geometry and your touch input; it does not use a camera.</li>
     </ul>
-    <p>Features depend on your device and permissions. The app does not request microphone, camera or contacts access. It does not access Health Connect.</p>
+    <p>Features depend on your device and permissions. The app requests optional microphone access for local sound-level and frequency analysis; it does not request camera or contacts access. It does not access Health Connect.</p>
 
     <h3>3. Permissions and your control</h3>
     <p>Depending on the feature and Android version, the app requests location, nearby-device/Bluetooth, activity-recognition, body-sensor or heart-rate permissions. Wi-Fi/network-state permissions provide connection information. You can decline optional permissions or revoke them in Android settings; the affected feature may then be unavailable.</p>
@@ -76,7 +77,7 @@
   </article>
   <article id="de" lang="de" aria-labelledby="de-title">
     <h2 id="de-title">Datenschutzerklärung</h2>
-<p>Diese Erklärung erläutert die Verarbeitung von Informationen bei der Nutzung der Android-App MultiSensorTool sowie das Hosting dieser Datenschutzseite. Sie beschreibt den für Version 1.8 geprüften Funktionsumfang.</p>
+<p>Diese Erklärung erläutert die Verarbeitung von Informationen bei der Nutzung der Android-App MultiSensorTool sowie das Hosting dieser Datenschutzseite. Sie beschreibt den für Version 1.9 geprüften Funktionsumfang.</p>
     <p class="summary">Messwerte werden auf Ihrem Gerät verarbeitet. Wir betreiben keinen Dienst, der Ihre Messwerte empfängt. Es gibt keine Benutzerkonten, Werbung oder eingebundenen Analyse- bzw. Werbe-SDKs. Dateiexporte und Android-Systembackups sind davon getrennt und werden nachfolgend erläutert.</p>
 
     <h3>1. Verantwortlicher und Kontakt</h3>
@@ -92,9 +93,10 @@
       <li><strong>Standort:</strong> wenn Sie GPS verwenden oder GPS aufzeichnen, verarbeitet die App den von Android bereitgestellten Standort, einschließlich Breiten- und Längengrad, Genauigkeit sowie gegebenenfalls Höhe, Geschwindigkeit und Bewegungsrichtung. Die Standortberechtigung kann außerdem erforderlich sein, damit Android WLAN-Netzwerkkennungen bereitstellt oder auf älteren Android-Versionen die Bluetooth-Suche ermöglicht. Die App fordert keine Berechtigung für den Standortzugriff im Hintergrund an.</li>
       <li><strong>WLAN:</strong> Verbindungsstatus, Signalstärke (RSSI in dBm), Netzwerkname (SSID), Adresse des Zugangspunkts (BSSID), MAC-Adresse des Telefons, sofern Android den Zugriff erlaubt, Frequenz, Verbindungsgeschwindigkeit, lokale IP-Adressen, Subnetz/Präfix, Gateways, DNS, DHCP-Server, Netzwerkschnittstelle, MTU und Informationen zu privatem DNS, soweit verfügbar. Ausgewählte WLAN-Aufzeichnungen enthalten Signalwerte und die für die App verfügbaren Netzwerkkennungen bzw. Namen.</li>
       <li><strong>Bluetooth:</strong> Verbindungsinformationen, Gerätenamen und -adressen, Such- bzw. Advertising-Informationen und Signalstärke. Bei der Suche können vorübergehend auch Informationen über nicht verbundene Geräte in der Nähe empfangen und im Arbeitsspeicher gehalten werden. Anzeige und Aufzeichnungen verwenden nur verbundene Geräte. Eine Bluetooth-Aufzeichnung kann Name, Adresse, RSSI und Messzeitpunkt des verbundenen Geräts enthalten. Die App koppelt Geräte nicht automatisch und baut keine eigenen Verbindungen zu entfernten Geräten auf.</li>
+      <li><strong>Mikrofon:</strong> mit Ihrer Berechtigung werden Audiodaten im Arbeitsspeicher ausgewertet, solange sich die App im Vordergrund befindet. Dies dient der Anzeige digitaler Spitzenpegel und eines Frequenzspektrums. Bei ausgewählter Mikrofonaufzeichnung werden nur Spitzenpegel (dBFS), die zugehörigen stärksten Frequenzen (Hz) und Zeitstempel in der gemeinsamen CSV gespeichert. Es werden keine Audiodateien, Sprachtranskripte oder gespeicherten Spektren erstellt; Audio wird nicht zum Entwickler hochgeladen. Den Zugriff beenden Sie durch Verlassen des Werkzeugs außerhalb einer Aufzeichnung, Abwählen im Recorder, Verlassen der App oder Widerruf der Berechtigung. Für exportierte Messwert-CSV-Dateien und Systembackups gelten die nachfolgenden Regeln.</li>
       <li><strong>Aufzeichnungen und Einstellungen:</strong> ausgewählte Messwerte, Einheiten, Zeitstempel und Genauigkeitsangaben werden gespeichert, wenn Sie eine Aufzeichnung starten. Außerdem speichert die App lokale Einstellungen wie ausgewählte Sensoren, Aufzeichnungsoptionen, Maßeinheiten des Messschiebers und Bildschirmkalibrierung. Der Messschieber verwendet Bildschirmgeometrie und Berührungseingaben, keine Kamera.</li>
     </ul>
-    <p>Die Funktionen hängen von Ihrem Gerät und den erteilten Berechtigungen ab. Die App fordert keinen Zugriff auf Mikrofon, Kamera oder Kontakte an. Sie greift nicht auf Health Connect zu.</p>
+    <p>Die Funktionen hängen von Ihrem Gerät und den erteilten Berechtigungen ab. Die App fordert optional Mikrofonzugriff für die lokale Pegel- und Frequenzanalyse an; sie fordert keinen Zugriff auf Kamera oder Kontakte an. Sie greift nicht auf Health Connect zu.</p>
 
     <h3>3. Berechtigungen und Ihre Kontrolle</h3>
     <p>Je nach Funktion und Android-Version fordert die App Berechtigungen für Standort, Geräte in der Nähe/Bluetooth, Aktivitätserkennung, Körpersensoren oder Herzfrequenz an. WLAN- und Netzwerkstatusberechtigungen ermöglichen die Anzeige von Verbindungsinformationen. Sie können optionale Berechtigungen verweigern oder in den Android-Einstellungen widerrufen; die betroffene Funktion ist dann gegebenenfalls nicht verfügbar.</p>
